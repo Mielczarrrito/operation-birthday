@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Operation Birthday</title>
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <canvas id="stars"></canvas>
+
+    <!-- Authentication Screen -->
+    <section id="password-screen" class="screen active">
+      <div class="login-card">
+        <p class="mission-label">OPERATION BIRTHDAY</p>
+
+        <h1>Mission Authentication</h1>
+
+        <p class="description">Wprowadź hasło otrzymane od dowódcy misji.</p>
+
+        <input type="password" id="password" placeholder="Access Code" />
+
+        <button id="login-btn">Unlock Mission</button>
+
+        <p id="message"></p>
+      </div>
+    </section>
+    <!-- Boot Screen -->
+    <section id="boot-screen" class="screen">
+      <div class="terminal">
+        <div id="terminal-output"></div>
+      </div>
+    </section>
+    <!-- Mission Screen -->
+
+    <section id="mission-screen" class="screen">
+      <div class="mission-card">
+        <div id="mission-progress"></div>
+
+        <h2 id="mission-title"></h2>
+
+        <p id="mission-question"></p>
+
+        <div id="mission-media"></div>
+
+        <div id="mission-answers"></div>
+
+        <div id="mission-feedback"></div>
+      </div>
+    </section>
+    <!-- Envelope Screen -->
+
+    <section id="envelope-screen" class="screen">
+      <div class="envelope-wrapper">
+        <div class="archive-title">Birthday Archive</div>
+
+        <div class="archive-subtitle">CLASSIFIED</div>
+
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+
+          <div class="letter" id="letter">
+            <div class="letter-content">
+              <h2>Dla Ani!</h2>
+            </div>
+          </div>
+
+          <div class="envelope-front"></div>
+
+          <div class="envelope-flap"></div>
+
+          <div class="seal">★</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Letter Screen -->
+
+    <section id="letter-screen" class="screen">
+      <div class="big-letter">
+        <h1>Dla Ani! ❤️</h1>
+
+        <p>Nie codziennie kończy się 29 lat.</p>
+
+        <p>...</p>
+
+        <p>Co ja gadam...</p>
+
+        <h2>19! 😇</h2>
+
+        <p>Choć wyglądasz na niecałe 10.</p>
+
+        <p>🥳🥳🥳</p>
+
+        <h2>Z tej okazji...</h2>
+
+        <h1>WSZYSTKIEGO CO NAJLEPSZE!</h1>
+
+        <p>Zdrowia, szczęścia i spełnienia marzeń!</p>
+
+        <p>Obyś nigdy się nie zmieniała.</p>
+
+        <p>
+          Bo nutka skrytości,<br />
+          odrobinka szaleństwa,<br />
+          masa energii (czasem przerywana drzemkami 😄),<br />
+          ciutka stresu,<br />
+          sporo ciekawości,<br />
+          parę łyżek tofu,<br />
+          odwaga,<br />
+          kreatywność<br />
+          i uśmiech na buzi...
+        </p>
+
+        <p><strong>to najlepsze z możliwych połączeń. ❤️</strong></p>
+
+        <p>Zwiedzaj świat.</p>
+
+        <p>Nigdy się nie poddawaj.</p>
+
+        <p>
+          I zawsze patrz w gwiazdy,<br />
+          bo tam rodzą się najwspanialsze marzenia. ✨
+        </p>
+
+        <p>
+          Nie daj się nocnym koszmarkom<br />
+          ani żadnym lamusom,<br />
+          którzy Cię wkurzają!
+        </p>
+
+        <p>Źle czy dobrze...</p>
+
+        <p>to pokaże czas.</p>
+
+        <p>Najważniejsze to być tu i teraz...</p>
+
+        <p><strong>i żyć.</strong></p>
+
+        <h2>❤️</h2>
+
+        <h1>100 lat!</h1>
+
+        <img src="assets/images/neum.jpg" class="letter-photo" />
+
+        <p><strong>Dziękuję, że byłaś.</strong></p>
+
+        <img src="assets/images/teraz.jpg" class="letter-photo" />
+
+        <p><strong>I dziękuję, że jesteś!</strong></p>
+
+        <br />
+
+        <h2>~ Jakub</h2>
+
+        <br />
+
+        <p>END OF ARCHIVE</p>
+
+        <p>MISSION ACCOMPLISHED</p>
+
+        <h2>❤️</h2>
+      </div>
+    </section>
+
+    <script src="js/background.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/missions.js"></script>
+    <script src="js/loading.js"></script>
+    <script src="js/password.js"></script>
+    <script src="js/envelope.js"></script>
+  </body>
+</html>

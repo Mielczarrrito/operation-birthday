@@ -1,0 +1,33 @@
+:root {
+  --background: #050816;
+
+  --card: #0d1328;
+
+  --primary: #6c63ff;
+
+  --secondary: #8be9fd;
+
+  --text: #ffffff;
+
+  --text-light: #b8c3e0;
+
+  --success: #58ff99;
+
+  --danger: #ff6868;
+
+  --glass: rgba(255, 255, 255, 0.08);
+
+  --border: rgba(255, 255, 255, 0.12);
+
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+
+  --radius: 18px;
+
+  --transition: 0.3s ease;
+}
+
+:root {
+  --font-title: "Space Grotesk", sans-serif;
+
+  --font-text: "Poppins", sans-serif;
+}
